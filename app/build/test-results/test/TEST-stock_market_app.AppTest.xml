@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="stock_market_app.AppTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-05-03T21:03:29" hostname="kizito-Lenovo-V15-G4-AMN" time="0.038">
+  <properties/>
+  <testcase name="testStockPriceClass" classname="stock_market_app.AppTest" time="0.038"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

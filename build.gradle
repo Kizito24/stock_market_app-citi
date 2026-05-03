@@ -1,0 +1,4 @@
+// This is the root build configuration for stock_market_app-citi
+subprojects {
+    // Configuration for all subprojects
+}

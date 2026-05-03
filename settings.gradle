@@ -1,0 +1,3 @@
+rootProject.name = 'stock_market_app-citi'
+
+include 'app'
